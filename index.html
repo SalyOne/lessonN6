@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+
+    <!--  -->
+    <!--  ა თეგის ვარიენტების ახსნა     -->
+    <h1> < a > თეგის მაგალითები :</h1>
+    <ul>
+        <li>
+            <span> იგივე ფაილში მყოფი გვერდის დალინკვა: მაუსის ზეგ გაჩერებაზე გამოჩნდება სათაური</span>
+            <a href="about-us.html" title="About us page link"> about us</a>
+        </li>
+        <li>
+            <span> ინტერნეტიდან აღებული ლინკზე გადასვლა</span>
+            <a href="https://www.google.com/"> Google</a>
+        </li>
+        <li>
+            <span> ინტერნეტიდან აღებული ლინკiს ცაკლე ფანჯარაში გახსნა</span>
+            <a href="https://www.google.com/" target="_self" rel="nofollow" > Google</a>
+        </li>
+        <li>
+            <span> ფაილის გადმოწერა. <small>შესაძლებელია როგორც ფაილის ისე ფოტოს გადმოწერა</small></span>
+            <a href="/images/aTagRel.png" target="_blank" download > teqsti</a>
+        </li>
+        <li>
+            <span> სექციის Id ით გადასვლა, სექციამდე მისვლა </small></span>
+            <a href="#sectionId" title="go to about us section"> Go To ABout Us section</a>
+        </li>
+    </ul>
+<!-- აქ წერია ფოტოს თეგზე ინფორმაცია -->
+    <h2> < img > თეგის მაგალითები :</h2>
+    <ul>
+        <li>
+            <span> იგივე ფაილში მყოფი გვერდის დალინკვა: მაუსის ზეგ გაჩერებაზე გამოჩნდება სათაური</span>
+            <img src="images/OM.webp" alt=" here is a photo image">
+        </li>
+        <li class="image-container">
+            <span> ინტერნეტიდან აღებული ლინკზე გადასვლა</span>
+            <img src="https://img.freepik.com/free-photo/woman-beach-with-her-baby-enjoying-sunset_52683-144131.jpg?size=626&ext=jpg" alt="image from internet">
+
+        </li>
+    </ul>
+    
+    <div class="parent-class">
+        <div class="box "> text 1</div>
+        <div class="box "> text 2</div>
+    </div>
+
+
+    <div class="transformParent">
+        <div class="box "> text 3</div>
+        <div class="box  secondBox"> text 4</div>
+    </div>
+
+    <p class="shadowClass">text-shadow: offset-x offset-y blur-radius color;</p>
+    <p class="transformClass">text-transform</p>
+    <div class="parent-class">
+        <p class="basic-shadow">text-shadow</p>
+    </div>
+
+    <div class="hoverEffectParent">
+        <div class="box "> text 3</div>
+        <div class="box"> text 4</div>
+    </div>
+
+    <hr>
+    <hr>
+    <hr>
+    <hr>
+    <p  style="height: 500px;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas ea quo aperiam ducimus tempore fuga placeat aut repudiandae eum. Minima eligendi quod iure consequatur optio deleniti. Ea, fugiat modi? Vitae!</p>
+
+    <p id="sectionId" style="height: 500px; background-color: light;">
+        <a href="#"> go to top</a>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas ea quo aperiam ducimus tempore fuga placeat aut repudiandae eum. Minima eligendi quod iure consequatur optio deleniti. Ea, fugiat modi? Vitae!</p>
+    <p  style="height: 500px;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas ea quo aperiam ducimus tempore fuga placeat aut repudiandae eum. Minima eligendi quod iure consequatur optio deleniti. Ea, fugiat modi? Vitae!</p>
+</body>
+</html>

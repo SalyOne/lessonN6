@@ -1,0 +1,213 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+
+h1{
+    font-size: 30px;
+    color: #000000;
+    /* color: #0ff; */
+}
+ul{
+    font-size: 16px;
+    
+}
+.image-container{
+    display: flex;
+    align-items: center;
+}
+.parent-class,
+.transformParent{
+  background-color: #333;
+}
+
+.parent-class .box{
+  width: 100px;
+  height: 100px;
+  background-color: aquamarine;
+  font-weight: bold;
+  display: inline-block;
+  
+  margin-left: 15px;
+  padding-left: 15px;
+
+  margin: 20px;
+  margin: 15px 20px;
+  margin: 10px 15px 5px 20px;
+  
+  margin-top: 20px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+  margin-left: 20px;
+
+  padding: 20px;
+  padding: 5px 30px;
+  padding: 5px 15px 20px 50px;
+
+  padding-top: 5px;
+  padding-right: 30px;
+  padding-bottom: 5px;
+  padding-left: 30px;
+
+}
+
+.transformParent .box{
+  width: 100px;
+  height: 100px;
+  background-color: blueviolet;
+  font-weight: bold;
+  display: inline-block;
+  border: 1px solid black;
+} 
+.transformParent .secondBox{
+  /* transform: translate(50px, 50px);
+  transform: translateX(50%);
+  transform: translateY(50px); */
+
+  
+  /*
+  transform: rotate(-90deg);
+  
+  transform: scale(2);
+    
+  transform: skew(15deg);
+
+  */
+
+  /* transform: rotate(15deg) scale(1.1,1.2) skew(45deg); */
+  opacity: 0;
+  /* display: none; */
+}
+
+/*  ელემენტის transform დადების კოდი */
+.transformClass{
+    transform: translate(20px);
+
+    transform: rotate(15deg) scale(1.1,1.2);
+    transform: scale(1.1,1.2);
+    transform: skew(45deg);
+
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+    text-align: center;
+    margin: 0 auto;
+}
+/*  ელემენტის ჩრდილის დადების კოდი */
+.shadowClass{
+    display: inline-block;
+    padding: 50px;
+    margin-left: 50px;
+    box-shadow: 2px 2px 5px 5px rgba(0, 0, 0, 0.2);
+    /* box-shadow: 0 0 15px 3px rgba(255, 0, 150, 0.8); */
+    box-shadow: 
+        2px 2px 5px rgba(0, 0, 0, 0.2), -2px -2px 5px rgba(255, 255, 255, 0.4);
+
+    
+}
+
+.insetShadow{
+  box-shadow: inset 5px 4px 18px 5px red;
+  /* box-shadow: 0 4px 18px 5px rgb(255, 255, 255); */
+}
+.text-shadow{
+    text-shadow: 2px 2px 0px black
+}
+
+
+/*  text shadow */
+.basic-shadow {
+  font-size: 3rem;
+  color: #333;
+  text-shadow: 2px 2px 5px rgb(61, 189, 14);
+}
+/*  */
+.sharp-shadow {
+  font-size: 3rem;
+  color: crimson;
+ /* color:blue; */
+  text-shadow: 3px 3px 0 black;
+  
+}
+.glow {
+  font-size: 1rem;
+  color: #0ff;
+  background: #111;
+  padding: 10px;
+  text-shadow:
+    0 0 5px #0ff,
+    0 0 10px #0ff,
+    0 0 20px #0ff;
+}
+.multi-shadow {
+  font-size: 3rem;
+  color: white;
+  background-color: #444;
+  padding: 10px;
+  text-shadow:
+    1px 1px 0 black,
+    3px 3px 5px #666;
+} 
+.hoverEffectParent{
+  margin-top: 60px;
+  background-color: black;
+  padding: 30px;
+}
+.hoverEffectParent .box{
+  width: 60px;
+  height: 60px;
+  background-color: #7fff00;
+  display: inline-block;
+  margin: 20px;
+  transition: 2s;
+}
+.hoverEffectParent .box:hover{
+  
+  background-color: red;
+}
+
+
+
+
+
+
+
+.border{
+  /* border: [border-width] [border-style] [border-color]; */
+
+
+  border-width: thin;       /* predefined keyword */
+  border-width: 2px;   /* numeric value */
+  
+/* თითოეულ მხარეს რომ ქონდეს სხვადასხვა სისქის ღობე */
+  border-top-width: 1px;
+  border-right-width: 2px;
+  border-bottom-width: 3px;
+  border-left-width: 4px;
+
+  border-style: solid;     /* solid line */
+  border-style: dashed;    /* dashed line */
+  border-style: dotted;    /* dotted line */
+  border-style: double;    /* double line */
+  border-style: groove;    /* 3D grooved look */
+  border-style: none;      /* no border */
+
+  border-color: red;
+  border-color: #333;
+  border-color: rgba(0, 0, 0, 0.5);
+
+
+/* თითოეულ მხარეს რომ ქონდეს სხვადასხვა სტილის ღობე */
+  border-top: 2px solid green;
+  border-right: 4px dotted red;
+  border-bottom: 5px double black;
+  border-left: 1px dashed orange;
+}
+
+.border-radious{
+  border-radius: 50%;
+  border-radius: 10px;
+}
